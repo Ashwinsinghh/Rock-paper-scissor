@@ -1,0 +1,14 @@
+rock 9
+paper 10
+scissors 6
+last scissors
+TRANS
+rock->rock 2
+rock->paper 7
+rock->scissors 0
+paper->rock 4
+paper->paper 0
+paper->scissors 6
+scissors->rock 2
+scissors->paper 3
+scissors->scissors 0

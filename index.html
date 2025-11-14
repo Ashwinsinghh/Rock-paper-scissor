@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rock Paper Scissors — Smart AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Rock • Paper • Scissors — Smart AI</h1>
+      <p class="subtitle">Compile the C++ AI, then run the Node server.</p>
+    </header>
+
+    <main>
+      <section class="board">
+        <div class="hand player">
+          <div class="label">You</div>
+          <div id="playerChoice" class="choice">—</div>
+        </div>
+        <div class="center">
+          <div id="result" class="result">Make a move</div>
+          <div class="controls">
+            <button id="btn-rock" class="move">🪨 Rock</button>
+            <button id="btn-paper" class="move">📄 Paper</button>
+            <button id="btn-scissors" class="move">✂️ Scissors</button>
+          </div>
+        </div>
+        <div class="hand ai">
+          <div class="label">AI</div>
+          <div id="aiChoice" class="choice">—</div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div><strong>Score</strong></div>
+        <div class="scoreline"><span id="youScore">0</span> — <span id="aiScore">0</span></div>
+        <div class="history" id="history"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="small">AI executable: <code>rps_ai</code>. Use <code>rps_ai reset</code> to reset counts. See README for details.</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
